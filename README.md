@@ -1,16 +1,27 @@
-## Boas vindas ao meu perfil 💜
+### Boas vindas ao meu perfil 💜
 
-Meu nome é Letícia!
+Olá! Meu nome é **Letícia Carolina Siqueira**, sou estudante de **Gestão da Tecnologia da Informação (FATEC Assis)** e apaixonada por aprender tecnologia na prática.
 
-- Estudei com a [Alura](https://www.alura.com.br) no meu ensino médio
-- Atualmente curso Gestão da Tecnologia da Informação (Gestão de TI)
-- Estou me desenvolvendo na linguagem JavaScript pela plataforma [DIO](https://web.dio.me/home)
-- Utilizo esse espaço para minha organização e compartilhamento dos meus projetos desenvolvidos
+* 💻 Atuo com **Suporte Técnico e Help Desk (PROATI)** e sou **Monitora de Matemática Discreta** na faculdade
+* 📚 Estudei fundamentos web com a **Alura** e atualmente estou me desenvolvendo em **JavaScript** pela plataforma **DIO**
+* 🚀 Tenho grande interesse em **Desenvolvimento Web, Automação de Processos e Inteligência Artificial**
+* 📂 Utilizo este espaço para organizar meus estudos, exercícios e compartilhar minha evolução na programação
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+
+---
 
 ### Você pode entrar em contato comigo 📫
 
-leticiacarolinasiqueira00@gmail.com
-
-@__siqleticia
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/let%C3%ADcia-carolina-siqueira/)
+[![Gmail](https://shields.io)](mailto:leticiacarolinasiqueira00@gmail.com)
 
 
