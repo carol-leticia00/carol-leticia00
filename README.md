@@ -23,7 +23,7 @@ Olá! Meu nome é **Letícia Carolina Siqueira**, sou estudante de **Gestão da 
 
 ### 📫 Você pode entrar em contato comigo
 
-* 🔗 *LinkedIn:* [https://www.linkedin.com/in/let%C3%ADcia-carolina-siqueira/]
+* 🔗 *LinkedIn:* https://www.linkedin.com/in/let%C3%ADcia-carolina-siqueira/
 * 📧 *E-mail:* leticiacarolinasiqueira00@gmail.com
 
 
